@@ -1,0 +1,5 @@
+# 编译输出目录
+cmake-build-debug/
+
+# CLion / IDE 配置目录
+.idea/
